@@ -1,0 +1,3 @@
+Session_ID,Case_ID,Account_ID,Device_ID,Session_Start,Session_End,Boundary_Source
+C01-S1,DEMO-CUSTOM-01,EXM-OFF01,EXAM-PC-02,2026-11-12 09:05,2026-11-12 11:40,derived from exact login/logout records
+C01-S2,DEMO-CUSTOM-01,EXM-LA03,EXAM-PC-02,2026-11-12 22:40,2026-11-12 23:35,derived from exact login/logout records

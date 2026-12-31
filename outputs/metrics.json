@@ -1,0 +1,544 @@
+{
+  "generated_at": "2026-12-21 08:44",
+  "dataset": {
+    "train_cases": 1491,
+    "test_cases": 509,
+    "unseen_cases": 200,
+    "train_families": 30,
+    "test_families": 10,
+    "evidence_records": 27823,
+    "features_classification": 28,
+    "features_regression": 31
+  },
+  "classification": {
+    "selected": "Random Forest",
+    "candidates": {
+      "SVC (RBF)": {
+        "best_params": {
+          "clf__C": 0.5,
+          "clf__gamma": "scale"
+        },
+        "cv_f1_macro": 0.9196696307465508,
+        "cv_f1_std": 0.014528568923157851,
+        "fit_seconds": 13.8,
+        "test": {
+          "accuracy": 0.8801571709233792,
+          "precision_macro": 0.8904800241842649,
+          "recall_macro": 0.8816466736283886,
+          "f1_macro": 0.8829282607179106,
+          "f1_weighted": 0.880521467656755,
+          "report": {
+            "Normal/Authorized Activity": {
+              "precision": 0.7803030303030303,
+              "recall": 0.9809523809523809,
+              "f1-score": 0.869198312236287,
+              "support": 105.0
+            },
+            "Unauthorized Account Access": {
+              "precision": 0.8380952380952381,
+              "recall": 0.7787610619469026,
+              "f1-score": 0.8073394495412844,
+              "support": 113.0
+            },
+            "Suspected Data Leakage": {
+              "precision": 0.946236559139785,
+              "recall": 0.8888888888888888,
+              "f1-score": 0.9166666666666666,
+              "support": 99.0
+            },
+            "Suspected Malware Incident": {
+              "precision": 0.9888888888888889,
+              "recall": 0.9175257731958762,
+              "f1-score": 0.9518716577540107,
+              "support": 97.0
+            },
+            "Unauthorized File/Permission Change": {
+              "precision": 0.898876404494382,
+              "recall": 0.8421052631578947,
+              "f1-score": 0.8695652173913043,
+              "support": 95.0
+            },
+            "accuracy": 0.8801571709233792,
+            "macro avg": {
+              "precision": 0.8904800241842649,
+              "recall": 0.8816466736283886,
+              "f1-score": 0.8829282607179106,
+              "support": 509.0
+            },
+            "weighted avg": {
+              "precision": 0.8872877801387177,
+              "recall": 0.8801571709233792,
+              "f1-score": 0.8805214676567548,
+              "support": 509.0
+            }
+          },
+          "confusion_matrix": [
+            [
+              103,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              16,
+              88,
+              2,
+              1,
+              6
+            ],
+            [
+              3,
+              7,
+              88,
+              0,
+              1
+            ],
+            [
+              4,
+              2,
+              0,
+              89,
+              2
+            ],
+            [
+              6,
+              8,
+              1,
+              0,
+              80
+            ]
+          ],
+          "labels": [
+            "Normal/Authorized Activity",
+            "Unauthorized Account Access",
+            "Suspected Data Leakage",
+            "Suspected Malware Incident",
+            "Unauthorized File/Permission Change"
+          ]
+        }
+      },
+      "Random Forest": {
+        "best_params": {
+          "clf__max_depth": 12,
+          "clf__min_samples_leaf": 1,
+          "clf__n_estimators": 400
+        },
+        "cv_f1_macro": 0.9229635807018223,
+        "cv_f1_std": 0.020070436532259355,
+        "fit_seconds": 18.8,
+        "test": {
+          "accuracy": 0.899803536345776,
+          "precision_macro": 0.9064052499805021,
+          "recall_macro": 0.9018500790519287,
+          "f1_macro": 0.901847313105551,
+          "f1_weighted": 0.8995522719627073,
+          "report": {
+            "Normal/Authorized Activity": {
+              "precision": 0.8110236220472441,
+              "recall": 0.9809523809523809,
+              "f1-score": 0.8879310344827587,
+              "support": 105.0
+            },
+            "Unauthorized Account Access": {
+              "precision": 0.8725490196078431,
+              "recall": 0.7876106194690266,
+              "f1-score": 0.827906976744186,
+              "support": 113.0
+            },
+            "Suspected Data Leakage": {
+              "precision": 0.9484536082474226,
+              "recall": 0.9292929292929293,
+              "f1-score": 0.9387755102040817,
+              "support": 99.0
+            },
+            "Suspected Malware Incident": {
+              "precision": 1.0,
+              "recall": 0.9587628865979382,
+              "f1-score": 0.9789473684210527,
+              "support": 97.0
+            },
+            "Unauthorized File/Permission Change": {
+              "precision": 0.9,
+              "recall": 0.8526315789473684,
+              "f1-score": 0.8756756756756757,
+              "support": 95.0
+            },
+            "accuracy": 0.899803536345776,
+            "macro avg": {
+              "precision": 0.9064052499805021,
+              "recall": 0.9018500790519287,
+              "f1-score": 0.901847313105551,
+              "support": 509.0
+            },
+            "weighted avg": {
+              "precision": 0.9040322725877047,
+              "recall": 0.899803536345776,
+              "f1-score": 0.8995522719627073,
+              "support": 509.0
+            }
+          },
+          "confusion_matrix": [
+            [
+              103,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              15,
+              89,
+              2,
+              0,
+              7
+            ],
+            [
+              2,
+              5,
+              92,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              93,
+              2
+            ],
+            [
+              6,
+              7,
+              1,
+              0,
+              81
+            ]
+          ],
+          "labels": [
+            "Normal/Authorized Activity",
+            "Unauthorized Account Access",
+            "Suspected Data Leakage",
+            "Suspected Malware Incident",
+            "Unauthorized File/Permission Change"
+          ]
+        }
+      },
+      "Logistic Regression": {
+        "best_params": {
+          "clf__C": 1
+        },
+        "cv_f1_macro": 0.9221871524379365,
+        "cv_f1_std": 0.012399522413568058,
+        "fit_seconds": 0.8,
+        "test": {
+          "accuracy": 0.9037328094302554,
+          "precision_macro": 0.9105963781332639,
+          "recall_macro": 0.9051830190327926,
+          "f1_macro": 0.9059597660098457,
+          "f1_weighted": 0.9037367209280287,
+          "report": {
+            "Normal/Authorized Activity": {
+              "precision": 0.824,
+              "recall": 0.9809523809523809,
+              "f1-score": 0.8956521739130435,
+              "support": 105.0
+            },
+            "Unauthorized Account Access": {
+              "precision": 0.8598130841121495,
+              "recall": 0.8141592920353983,
+              "f1-score": 0.8363636363636363,
+              "support": 113.0
+            },
+            "Suspected Data Leakage": {
+              "precision": 0.9479166666666666,
+              "recall": 0.9191919191919192,
+              "f1-score": 0.9333333333333333,
+              "support": 99.0
+            },
+            "Suspected Malware Incident": {
+              "precision": 0.9787234042553191,
+              "recall": 0.9484536082474226,
+              "f1-score": 0.9633507853403142,
+              "support": 97.0
+            },
+            "Unauthorized File/Permission Change": {
+              "precision": 0.9425287356321839,
+              "recall": 0.8631578947368421,
+              "f1-score": 0.9010989010989011,
+              "support": 95.0
+            },
+            "accuracy": 0.9037328094302554,
+            "macro avg": {
+              "precision": 0.9105963781332637,
+              "recall": 0.9051830190327926,
+              "f1-score": 0.9059597660098457,
+              "support": 509.0
+            },
+            "weighted avg": {
+              "precision": 0.907660174071702,
+              "recall": 0.9037328094302554,
+              "f1-score": 0.9037367209280287,
+              "support": 509.0
+            }
+          },
+          "confusion_matrix": [
+            [
+              103,
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              13,
+              92,
+              4,
+              1,
+              3
+            ],
+            [
+              1,
+              6,
+              91,
+              0,
+              1
+            ],
+            [
+              2,
+              2,
+              0,
+              92,
+              1
+            ],
+            [
+              6,
+              6,
+              1,
+              0,
+              82
+            ]
+          ],
+          "labels": [
+            "Normal/Authorized Activity",
+            "Unauthorized Account Access",
+            "Suspected Data Leakage",
+            "Suspected Malware Incident",
+            "Unauthorized File/Permission Change"
+          ]
+        }
+      }
+    },
+    "selected_report_text": "                                     precision    recall  f1-score   support\n\n         Normal/Authorized Activity       0.81      0.98      0.89       105\n        Unauthorized Account Access       0.87      0.79      0.83       113\n             Suspected Data Leakage       0.95      0.93      0.94        99\n         Suspected Malware Incident       1.00      0.96      0.98        97\nUnauthorized File/Permission Change       0.90      0.85      0.88        95\n\n                           accuracy                           0.90       509\n                          macro avg       0.91      0.90      0.90       509\n                       weighted avg       0.90      0.90      0.90       509\n",
+    "unseen": {
+      "accuracy": 0.93,
+      "precision_macro": 0.9319038684892342,
+      "recall_macro": 0.9299999999999999,
+      "f1_macro": 0.9304679624325605,
+      "f1_weighted": 0.9304679624325606,
+      "report": {
+        "Normal/Authorized Activity": {
+          "precision": 0.8571428571428571,
+          "recall": 0.9,
+          "f1-score": 0.8780487804878049,
+          "support": 40.0
+        },
+        "Unauthorized Account Access": {
+          "precision": 0.9024390243902439,
+          "recall": 0.925,
+          "f1-score": 0.9135802469135802,
+          "support": 40.0
+        },
+        "Suspected Data Leakage": {
+          "precision": 0.9512195121951219,
+          "recall": 0.975,
+          "f1-score": 0.9629629629629629,
+          "support": 40.0
+        },
+        "Suspected Malware Incident": {
+          "precision": 1.0,
+          "recall": 0.925,
+          "f1-score": 0.961038961038961,
+          "support": 40.0
+        },
+        "Unauthorized File/Permission Change": {
+          "precision": 0.9487179487179487,
+          "recall": 0.925,
+          "f1-score": 0.9367088607594937,
+          "support": 40.0
+        },
+        "accuracy": 0.93,
+        "macro avg": {
+          "precision": 0.9319038684892342,
+          "recall": 0.93,
+          "f1-score": 0.9304679624325605,
+          "support": 200.0
+        },
+        "weighted avg": {
+          "precision": 0.9319038684892343,
+          "recall": 0.93,
+          "f1-score": 0.9304679624325607,
+          "support": 200.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          36,
+          2,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          37,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          39,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          37,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          0,
+          37
+        ]
+      ],
+      "labels": [
+        "Normal/Authorized Activity",
+        "Unauthorized Account Access",
+        "Suspected Data Leakage",
+        "Suspected Malware Incident",
+        "Unauthorized File/Permission Change"
+      ]
+    },
+    "unseen_report_text": "                                     precision    recall  f1-score   support\n\n         Normal/Authorized Activity       0.86      0.90      0.88        40\n        Unauthorized Account Access       0.90      0.93      0.91        40\n             Suspected Data Leakage       0.95      0.97      0.96        40\n         Suspected Malware Incident       1.00      0.93      0.96        40\nUnauthorized File/Permission Change       0.95      0.93      0.94        40\n\n                           accuracy                           0.93       200\n                          macro avg       0.93      0.93      0.93       200\n                       weighted avg       0.93      0.93      0.93       200\n"
+  },
+  "regression": {
+    "selected": "Gradient Boosting",
+    "candidates": {
+      "Random Forest": {
+        "best_params": {
+          "reg__max_depth": null,
+          "reg__min_samples_leaf": 6,
+          "reg__n_estimators": 300
+        },
+        "cv_MAE": 58.423833022173895,
+        "fit_seconds": 41.2,
+        "test": {
+          "MAE": 55.35502776887931,
+          "MSE": 5049.665883596075,
+          "RMSE": 71.06100114405984,
+          "R2": 0.5431457275788476
+        }
+      },
+      "Linear Regression": {
+        "best_params": {
+          "reg__fit_intercept": true
+        },
+        "cv_MAE": 60.86225346685787,
+        "fit_seconds": 0.2,
+        "test": {
+          "MAE": 59.22078250738391,
+          "MSE": 5676.320750894298,
+          "RMSE": 75.34136148819118,
+          "R2": 0.4864508966616733
+        }
+      },
+      "Gradient Boosting": {
+        "best_params": {
+          "reg__learning_rate": 0.05,
+          "reg__max_depth": 2,
+          "reg__n_estimators": 200
+        },
+        "cv_MAE": 57.77225726748246,
+        "fit_seconds": 18.2,
+        "test": {
+          "MAE": 55.60865821949888,
+          "MSE": 4946.158765019124,
+          "RMSE": 70.32893263102409,
+          "R2": 0.5525102420710831
+        }
+      }
+    },
+    "unseen": {
+      "MAE": 54.1825949277955,
+      "MSE": 4705.399411382117,
+      "RMSE": 68.59591395543993,
+      "R2": 0.5534409049374837
+    },
+    "residual_q10_q90": [
+      -88.26174418741985,
+      83.35158400347831
+    ],
+    "feature_importance_top10": {
+      "available_analysts": 0.2873,
+      "security_alert_total": 0.2172,
+      "n_planned_tasks": 0.1428,
+      "av_alert_count": 0.0747,
+      "process_anomaly_count": 0.0569,
+      "evidence_completeness": 0.0551,
+      "n_evidence": 0.0336,
+      "beacon_count": 0.0204,
+      "contradiction_count": 0.0196,
+      "mean_reliability": 0.016
+    }
+  },
+  "rule_engine_test": {
+    "n_cases": 400,
+    "accuracy": 0.7675,
+    "f1_macro": 0.7701743576855608,
+    "confusion_matrix": [
+      [
+        77,
+        0,
+        2,
+        4,
+        0
+      ],
+      [
+        21,
+        52,
+        0,
+        2,
+        13
+      ],
+      [
+        7,
+        19,
+        57,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        1,
+        69,
+        5
+      ],
+      [
+        16,
+        1,
+        0,
+        0,
+        52
+      ]
+    ]
+  },
+  "runtime_seconds": 139.3
+}

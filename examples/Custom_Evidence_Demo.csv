@@ -1,0 +1,11 @@
+Evidence_ID,Case_ID,Event_ID,Session_ID,Account_ID,Device_ID,File_ID,File_Sensitivity,Event_Type,Source,Time_Earliest,Time_Latest,Failed_Login_Count,Unusual_Login_Indicator,File_Access_Count,Permission_Status,Data_Transfer_MB,Destination,Device_Activity_Indicator,Security_Alert_Count,Evidence_Reliability,Description
+CASE-01-EV01,DEMO-CUSTOM-01,CASE-01-EVT01,C01-S1,EXM-OFF01,EXAM-PC-02,,,LOGIN_SUCCESS,auth_log,2026-11-12 09:05,2026-11-12 09:05,0,0,0,not_applicable,0.0,,0,0,0.95,
+CASE-01-EV02,DEMO-CUSTOM-01,CASE-01-EVT02,C01-S1,EXM-OFF01,EXAM-PC-02,FINAL_PAPER_CSC262.docx,confidential,FILE_READ,file_audit,2026-11-12 09:20,2026-11-12 09:20,0,0,2,authorized,0.0,,0,0,0.93,
+CASE-01-EV03,DEMO-CUSTOM-01,CASE-01-EVT03,C01-S1,EXM-OFF01,EXAM-PC-02,,,LOGOUT,auth_log,2026-11-12 11:40,2026-11-12 11:40,0,0,0,not_applicable,0.0,,0,0,0.9,
+CASE-01-EV04,DEMO-CUSTOM-01,CASE-01-EVT04,C01-S2,EXM-LA03,EXAM-PC-02,,,LOGIN_FAILED,auth_log,2026-11-12 22:31,2026-11-12 22:31,6,0,0,not_applicable,0.0,,0,0,0.9,6 failed attempts on exam-cell PC
+CASE-01-EV05,DEMO-CUSTOM-01,CASE-01-EVT05,C01-S2,EXM-LA03,EXAM-PC-02,,,LOGIN_UNUSUAL,auth_log,2026-11-12 22:40,2026-11-12 22:40,0,1,0,not_applicable,0.0,,0,0,0.88,login outside duty hours; account normally used in CS Lab-2
+CASE-01-EV06,DEMO-CUSTOM-01,CASE-01-EVT06,C01-S2,EXM-LA03,EXAM-PC-02,FINAL_PAPER_CSC262.docx,confidential,FILE_READ,file_audit,2026-11-12 22:44,2026-11-12 22:44,0,0,3,unauthorized,0.0,,0,0,0.86,
+CASE-01-EV07,DEMO-CUSTOM-01,CASE-01-EVT07,C01-S2,EXM-LA03,EXAM-PC-02,FINAL_PAPER_CSC262.docx,confidential,FILE_COPY,file_audit,,,0,0,1,unauthorized,0.0,,0,0,0.7,"copy operation recorded, time field corrupted"
+CASE-01-EV08,DEMO-CUSTOM-01,CASE-01-EVT08,C01-S2,EXM-LA03,EXAM-PC-02,MIDTERM_KEY_CSC262.pdf,confidential,FILE_READ,file_audit,2026-11-12 22:50,2026-11-12 23:20,0,0,1,unauthorized,0.0,,0,0,0.75,only a time window is available
+CASE-01-EV09,DEMO-CUSTOM-01,CASE-01-EVT09,C01-S2,EXM-LA03,EXAM-PC-02,,,LOGOUT,auth_log,2026-11-12 23:35,2026-11-12 23:35,0,0,0,not_applicable,0.0,,0,0,0.9,
+CASE-01-EV01,DEMO-CUSTOM-01,CASE-01-EVT01,C01-S1,EXM-OFF01,EXAM-PC-02,,,LOGIN_SUCCESS,auth_log,2026-11-12 09:05,2026-11-12 09:05,0,0,0,not_applicable,0.0,,0,0,0.95,
