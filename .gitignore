@@ -1,0 +1,21 @@
+# Python & notebooks
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.gradio/
+# Generated synthetic datasets and trained models
+/data/
+/models/
+/outputs/reports/
+/outputs/unseen_prediction_examples.csv
+# Local OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
